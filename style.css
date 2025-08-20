@@ -1,0 +1,180 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: "Fira Code", monospace;
+  background: #0a0a0a;
+  color: #cfcfcf;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  color: #00ffcc;
+  text-shadow: 0 0 8px #00ffcc;
+}
+
+/* Intro Section */
+.landing {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 80vh;
+  padding: 4rem;
+  background: #111;
+}
+
+.typewriter {
+  overflow: hidden;
+  border-right: .15em solid #00ffcc;
+  white-space: nowrap;
+  animation: typing 3s steps(20, end), blink-caret .75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink-caret {
+  from, to { border-color: transparent }
+  50% { border-color: #00ffcc }
+}
+
+.dot {
+  height: 12px;
+  width: 12px;
+  background-color: #00ff33;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 10px #00ff33;
+}
+
+.intro-logo img {
+  width: 300px;
+  filter: drop-shadow(0 0 10px #00ffcc);
+}
+
+/* Scroll hint */
+.scroll {
+  margin-top: 2rem;
+  font-style: italic;
+  color: #00ff33;
+  text-shadow: 0 0 5px #00ff33;
+}
+
+/* Sections */
+section {
+  padding: 4rem;
+  border-top: 1px solid #222;
+}
+
+/* About Me */
+.about p {
+  max-width: 600px;
+}
+.math {
+  color: #ff0066;
+  text-shadow: 0 0 6px #ff0066;
+}
+.links a {
+  margin: 0 1rem 0 0;
+  padding: 0.5rem 1rem;
+  border: 1px solid #00ffcc;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #00ffcc;
+  transition: all 0.2s ease-in-out;
+}
+.links a:hover {
+  background: #00ffcc;
+  color: black;
+  box-shadow: 0 0 10px #00ffcc;
+}
+
+/* Skills */
+.skills pre {
+  background: #000;
+  padding: 1rem;
+  border-radius: 8px;
+  color: #00ffcc;
+  text-shadow: 0 0 6px #00ffcc;
+}
+
+/* Projects */
+.project-card {
+  background: #111;
+  padding: 1.5rem;
+  border: 1px solid #00ffcc;
+  border-radius: 12px;
+  margin: 1rem 0;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.project-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 15px #00ffcc;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #111;
+  border-top: 1px solid #222;
+}
+.cursor {
+  animation: blink 1s infinite;
+}
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* Terminal-style window */
+.terminal-window {
+  background: #000;
+  border: 1px solid #00ffcc;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 255, 204, 0.4);
+  overflow: hidden;
+  max-width: 1000px;
+  margin: 2rem auto;
+}
+
+/* Header bar */
+.terminal-header {
+  display: flex;
+  align-items: center;
+  background: #111;
+  padding: 0.4rem 0.8rem;
+  border-bottom: 1px solid #222;
+  font-size: 0.9rem;
+  color: #00ffcc;
+  font-family: "Fira Code", monospace;
+}
+
+/* Colored dots */
+.dot {
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  margin-right: 6px;
+  display: inline-block;
+}
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+
+.title {
+  margin-left: auto;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+/* Body */
+.terminal-body {
+  padding: 1rem;
+  color: #00ffcc;
+  font-family: "Fira Code", monospace;
+  font-size: 0.95rem;
+  text-shadow: 0 0 6px #00ffcc;
+}
+
